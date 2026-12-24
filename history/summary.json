@@ -4,16 +4,16 @@
     "url": "https://goertz-invest.de",
     "icon": "https://icons.duckduckgo.com/ip3/goertz-invest.de.ico",
     "slug": "goertz-invest-de",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.87%",
-    "time": 1310,
+    "time": 1309,
     "timeDay": 1773,
     "timeWeek": 1890,
-    "timeMonth": 2080,
+    "timeMonth": 2079,
     "timeYear": 1360,
     "dailyMinutesDown": {
       "2026-01-19": 28,
@@ -24,7 +24,8 @@
       "2026-06-21": 97,
       "2026-06-27": 119,
       "2026-06-28": 84,
-      "2026-06-30": 101
+      "2026-06-30": 101,
+      "2026-12-24": 3
     }
   },
   {
@@ -41,7 +42,7 @@
     "time": 1059,
     "timeDay": 1089,
     "timeWeek": 1067,
-    "timeMonth": 1054,
+    "timeMonth": 1046,
     "timeYear": 1039,
     "dailyMinutesDown": {
       "2026-01-19": 27,
@@ -69,7 +70,7 @@
     "time": 1057,
     "timeDay": 925,
     "timeWeek": 995,
-    "timeMonth": 996,
+    "timeMonth": 989,
     "timeYear": 1034,
     "dailyMinutesDown": {
       "2026-05-16": 38,
@@ -96,7 +97,7 @@
     "time": 909,
     "timeDay": 747,
     "timeWeek": 929,
-    "timeMonth": 902,
+    "timeMonth": 898,
     "timeYear": 896,
     "dailyMinutesDown": {
       "2026-05-16": 33,
@@ -123,7 +124,7 @@
     "time": 778,
     "timeDay": 772,
     "timeWeek": 723,
-    "timeMonth": 812,
+    "timeMonth": 815,
     "timeYear": 765,
     "dailyMinutesDown": {
       "2026-05-16": 28,
@@ -150,7 +151,7 @@
     "time": 905,
     "timeDay": 917,
     "timeWeek": 878,
-    "timeMonth": 874,
+    "timeMonth": 873,
     "timeYear": 902,
     "dailyMinutesDown": {
       "2026-05-16": 24,
@@ -230,7 +231,7 @@
     "time": 672,
     "timeDay": 18872,
     "timeWeek": 3355,
-    "timeMonth": 1254,
+    "timeMonth": 1274,
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-10-21": 207,
@@ -243,11 +244,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/akademie.germo-goertz.de.ico",
     "slug": "akademie-germo-goertz-de",
     "status": "down",
-    "uptime": "91.30%",
+    "uptime": "91.28%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "82.51%",
+    "uptimeYear": "82.48%",
     "time": 1506,
     "timeDay": 542,
     "timeWeek": 787,
@@ -260,7 +261,7 @@
       "2026-06-27": 63,
       "2026-06-30": 180,
       "2026-09-19": 191,
-      "2026-12-24": 243,
+      "2026-12-24": 418,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -341,7 +342,7 @@
     "time": 3783,
     "timeDay": 2842,
     "timeWeek": 3124,
-    "timeMonth": 2724,
+    "timeMonth": 2791,
     "timeYear": 3941,
     "dailyMinutesDown": {
       "2026-05-08": 250,
